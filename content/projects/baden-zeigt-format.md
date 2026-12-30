@@ -4,7 +4,7 @@ thumbnail: /uploads/baden_zeigt_format_page_1.webp
 publish_date: 2026-11-30
 project_date: 10 December - 31 January
 description: collective exhibition in Baden
-highlight: UPCOMING
+highlight: NOW
 ---
 
 ![](/uploads/baden_zeigt_format_page_1.webp)
