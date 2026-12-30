@@ -21,11 +21,11 @@ elzaraoiseau@gmail.com
 
 [Nik Bärtsch](https://www.nikbaertsch.com/)
 
-![](/uploads/IMG_1717Ee.webp)
-
 ![](/uploads/IMG_1701e.webp)
 
 ![](/uploads/IMG_1711Ee.webp)
+
+![](/uploads/IMG_1717Ee.webp)
 
 ![](/uploads/DSCF3199e.webp)
 
