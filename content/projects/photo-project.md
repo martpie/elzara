@@ -1,6 +1,6 @@
 ---
 title: Faces
-thumbnail: /uploads/IMG_1579.webp
+thumbnail: /uploads/IMG_1716e.webp
 publish_date: 2026-10-03
 project_date: 2024-2026
 description: Photo portraits
@@ -16,6 +16,24 @@ Portraits of the artists, architects, designers, thinkers, creators, Humans...
 contact me if you like to see you among them:
 
 elzaraoiseau@gmail.com
+
+![](/uploads/DSCF3197Ee.webp)
+
+[Nik Bärtsch](https://www.nikbaertsch.com/)
+
+![](/uploads/IMG_1717Ee.webp)
+
+![](/uploads/IMG_1701e.webp)
+
+![](/uploads/IMG_1711Ee.webp)
+
+![](/uploads/DSCF3199e.webp)
+
+![](/uploads/IMG_1716e.webp)
+
+![](/uploads/IMG_1717e.webp)
+
+Nik
 
 ![](/uploads/IMG_1572.webp)
 
